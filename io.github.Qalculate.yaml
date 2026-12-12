@@ -29,8 +29,8 @@ modules:
       - /share/bakefile
     sources:
       - type: archive
-        url: https://github.com/wxWidgets/wxWidgets/releases/download/v3.2.12/wxWidgets-3.2.12.tar.bz2
-        sha256: a62719bb5e1dcc41c1a6fc1eecd499c7ee8521f70402c7b1bb3342a1e16344e0
+        url: https://github.com/wxWidgets/wxWidgets/releases/download/v3.4.0/wxWidgets-3.4.0.tar.bz2
+        sha256: e23668b201f7be4379db70006e307414657a1739300c3720f5915947533031f9
         x-checker-data:
           type: anitya
           project-id: 5150
@@ -49,8 +49,8 @@ modules:
   - name: libqalculate
     sources:
       - type: archive
-        url: https://github.com/Qalculate/libqalculate/releases/download/v5.13.1/libqalculate-5.13.1.tar.gz
-        sha256: cf8d3eaf3d85030115701e997b6585e69573e71add88e7758486c5d1b01d3cc3
+        url: https://github.com/Qalculate/libqalculate/releases/download/v5.13.2/libqalculate-5.13.2.tar.gz
+        sha256: 81af6c54018d5cbc9ce4df5a82c3ffb7b195193d72dcabb904f522b69936f3e6
         x-checker-data:
           type: anitya
           project-id: 230126
